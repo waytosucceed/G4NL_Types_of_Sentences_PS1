@@ -1,0 +1,247 @@
+{
+  "heading": "Types of Sentences",
+  "topics": [
+    {
+      "heading": "Types of Sentences",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Identify the type of sentence:<br> The sky is full of stars tonight.",
+    "options": [
+      { "text": "Declarative" },
+      { "text": "Interrogative" },
+      { "text": "Imperative" },
+      { "text": "Exclamatory" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "Identify the type of sentence:<br> Where did you put my book?",
+    "options": [
+      { "text": "Exclamatory" },
+      { "text": "Declarative" },
+      { "text": "Interrogative" },
+      { "text": "Imperative" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "Identify the type of sentence:<br> Please take your seat quickly.",
+    "options": [
+      { "text": "Exclamatory" },
+      { "text": "Declarative" },
+      { "text": "Imperative" },
+      { "text": "Interrogative" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "Identify the type of sentence: Wow! That roller coaster ride was amazing!",
+    "options": [
+      { "text": "Imperative" },
+      { "text": "Exclamatory" },
+      { "text": "Interrogative" },
+      { "text": "Declarative" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Which sentence is interrogative?",
+    "options": [
+      { "text": "Did you finish your homework?" },
+      { "text": "I finished my homework." },
+      { "text": "Please finish your homework." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "Which sentence is imperative?",
+    "options": [
+      { "text": "Can you help me?" },
+      { "text": "You are my best friend." },
+      { "text": "Pick up your toys after playing." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "Which sentence is exclamatory?",
+    "options": [
+      { "text": "Watch out for the dog!" },
+      { "text": "Do you see the dog?" },
+      { "text": "That is a big dog." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Identify the type of sentence:<br> The cake tastes delicious.",
+    "options": [
+      { "text": "Declarative" },
+      { "text": "Imperative" },
+      { "text": "Interrogative" },
+      { "text": "Exclamatory" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "Identify the type of sentence:<br> Turn off the lights before leaving.",
+    "options": [
+      { "text": "Declarative" },
+      { "text": "Imperative" },
+      { "text": "Exclamatory" },
+      { "text": "Interrogative" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Identify the type of sentence: <br>How many pencils do you have?",
+    "options": [
+      { "text": "Interrogative" },
+      { "text": "Exclamatory" },
+      { "text": "Imperative" },
+      { "text": "Declarative" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "Which sentence is declarative?",
+    "options": [
+      { "text": "What an interesting book!" },
+      { "text": "Is this book interesting?" },
+      { "text": "Read this interesting book." },
+      { "text": "This book is very interesting." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": "Which sentence is imperative?",
+    "options": [
+      { "text": "Please listen carefully." },
+      { "text": "I am listening carefully." },
+      { "text": "Are you listening carefully?" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "Identify the type of sentence:<br> What a beautiful sunset!",
+    "options": [
+      { "text": "Declarative" },
+      { "text": "Interrogative" },
+      { "text": "Exclamatory" },
+      { "text": "Imperative" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": "Identify the type of sentence:<br> Did you see my keys on the table?",
+    "options": [
+      { "text": "Imperative" },
+      { "text": "Interrogative" },
+      { "text": "Declarative" },
+      { "text": "Exclamatory" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "Identify the type of sentence:<br> Clean up your room before dinner.",
+    "options": [
+      { "text": "Declarative" },
+      { "text": "Interrogative" },
+      { "text": "Imperative" },
+      { "text": "Exclamatory" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": "Identify the type of sentence:<br> That was the funniest joke ever!",
+    "options": [
+      { "text": "Declarative" },
+      { "text": "Imperative" },
+      { "text": "Interrogative" },
+      { "text": "Exclamatory" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 17,
+    "question": "Identify the type of sentence:<br> We visited the zoo last weekend.",
+    "options": [
+      { "text": "Exclamatory" },
+      { "text": "Interrogative" },
+      { "text": "Declarative" },
+      { "text": "Imperative" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "Which sentence is imperative?",
+    "options": [
+      { "text": "Do not run in the hallway." },
+      { "text": "The hallway is very long." },
+      { "text": "Is the hallway long?" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Identify the type of sentence:<br> Do you want chocolate or vanilla ice cream?",
+    "options": [
+      { "text": "Interrogative" },
+      { "text": "Declarative" },
+      { "text": "Imperative" },
+      { "text": "Exclamatory" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "Which sentence is declarative?",
+    "options": [
+      { "text": "Can we play on the playground?" },
+      { "text": "What a big playground!" },
+      { "text": "The school has a big playground." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 21,
+    "question": "What does unpredictable mean?",
+    "options": [
+      { "text": "Easy to guess" },
+      { "text": "Changes suddenly without warning" },
+      { "text": "Always the same" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "Which sentence shows the meaning of growl?",
+    "options": [
+      { "text": "The cat growled up and slept peacefully." },
+      { "text": "The dog made a deep growl at the stranger." },
+      { "text": "The bird growled a happy tune." }
+    ],
+    "answer": 1
+  }
+]
+
+
+
+    }
+  ]
+}
